@@ -149,7 +149,7 @@ export default function Home() {
               Metodología
             </button>
             <button onClick={() => scrollToSection('zony')} className="text-sm font-medium text-foreground hover:text-primary transition-colors duration-200">
-              Para Zony Digital
+              Para Hogan Lovells
             </button>
             <button onClick={() => scrollToSection('opciones')} className="text-sm font-medium text-foreground hover:text-primary transition-colors duration-200">
               Opciones
