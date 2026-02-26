@@ -478,40 +478,40 @@ export default function Home() {
       <section id="zony" className="section bg-white">
         <div className="container">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-12 text-center">
-            Cómo FARVIEW Potencia a <span className="text-primary">Zony Digital</span>
+            Cómo FARVIEW Potencia a <span className="text-primary">Hogan Lovells México</span>
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="bg-white p-8 rounded-xl border border-border hover:border-primary hover:shadow-lg transition-all duration-300">
               <div className="text-5xl mb-4"></div>
-              <h3 className="text-2xl font-bold text-foreground mb-4">Anticipación de Tendencias y Cambios de Mercado</h3>
+              <h3 className="text-2xl font-bold text-foreground mb-4">Anticipación de Tendencias y Cambios</h3>
               <p className="text-muted-foreground mb-6">
-                Utilizar FWD Futures para que Zony Digital anticipe cambios en la demanda de infraestructura industrial, transformaciones tecnológicas y nuevas regulaciones en el Bajío. Esto permite posicionar servicios antes de que el mercado lo demande, creando ventaja competitiva.
+                Utilizar FWD Futures para que Hogan Lovells anticipe cambios en jurisprudencia, regulaciones, y tendencias del mercado legal. Esto permite posicionar prácticas y servicios antes de que la demanda lo requiera, creando ventaja competitiva en sectores clave como Compliance, Arbitraje y M&A.
               </p>
               <div className="flex items-center gap-2 text-sm text-primary font-semibold">
                 <span>✓</span>
-                <span>Liderazgo anticipado en el mercado</span>
+                <span>Liderazgo anticipado en prácticas estratégicas</span>
               </div>
             </div>
             <div className="bg-white p-8 rounded-xl border border-border hover:border-primary hover:shadow-lg transition-all duration-300">
               <div className="text-5xl mb-4"></div>
               <h3 className="text-2xl font-bold text-foreground mb-4">Redefinición Estratégica de la Propuesta de Valor</h3>
               <p className="text-muted-foreground mb-6">
-                Mediante FWD Strategy (planeación estratégica), Zony Digital co-crea con su equipo directivo una estrategia clara que integre prospectiva, posicionamiento y ejecución. Esto asegura que la estrategia sea una brújula viva que guía decisiones diarias, no solo un documento.
+                Mediante FWD Strategy, Hogan Lovells co-crea con su equipo de socios y líderes de práctica una estrategia clara que integre prospectiva, posicionamiento diferenciado y ejecución coordinada. Esto asegura que la estrategia sea una brújula viva que guía decisiones diarias, no solo un documento.
               </p>
               <div className="flex items-center gap-2 text-sm text-primary font-semibold">
                 <span>✓</span>
-                <span>Estrategia coherente y ejecutable</span>
+                <span>Estrategia legal coherente y ejecutable</span>
               </div>
             </div>
             <div className="bg-white p-8 rounded-xl border border-border hover:border-primary hover:shadow-lg transition-all duration-300">
               <div className="text-5xl mb-4"></div>
-              <h3 className="text-2xl font-bold text-foreground mb-4">Alineamiento de Equipos para Implementación de Cambios</h3>
+              <h3 className="text-2xl font-bold text-foreground mb-4">Alineamiento de Equipos en Temas Clave de la Firma</h3>
               <p className="text-muted-foreground mb-6">
-                Cuando Zony Digital necesita implementar cambios organizacionales o transformaciones internas, los FWD Action Rooms (Reuniones grupales clave) crean el espacio para que todos comprendan el "por qué", resuelvan resistencias y se comprometan con la ejecución. Acelera adopción y reduce fricción.
+                Cuando Hogan Lovells necesita alinear equipos en decisiones críticas (transacciones M&A, arbitrajes internacionales, respuestas de compliance), los FWD Action Rooms crean el espacio para que todos comprendan el "por qué", resuelvan conflictos de criterio y se comprometan con la ejecución coordinada. Acelera decisiones y reduce fricción.
               </p>
               <div className="flex items-center gap-2 text-sm text-primary font-semibold">
                 <span>✓</span>
-                <span>Cambio implementado con velocidad y compromiso</span>
+                <span>Decisiones alineadas con velocidad y trazabilidad</span>
               </div>
             </div>
           </div>
@@ -539,14 +539,14 @@ export default function Home() {
                 />
               </div>
               <p className="text-muted-foreground font-semibold mb-4">
-                Zony Digital prueba FARVIEW internamente
+                Hogan Lovells prueba FARVIEW en una práctica específica
               </p>
               {expandedOption === 'opcion1' && (
                 <div className="mt-6 pt-6 border-t border-border space-y-4">
                   <div>
                     <h4 className="font-bold text-foreground mb-2">Descripción:</h4>
                     <p className="text-muted-foreground">
-                      El primer paso es que Zony Digital prueba la metodología de FARVIEW para sus propios retos. Esto sirve como un caso de éxito rotundo y una prueba de valor irrefutable.
+                      El primer paso es que Hogan Lovells prueba la metodología de FARVIEW en una práctica específica (M&A, Arbitraje, Compliance). Esto sirve como un caso de éxito rotundo y una prueba de valor irrefutable para escalabilidad.
                     </p>
                   </div>
                   <div>
@@ -577,14 +577,14 @@ export default function Home() {
                 />
               </div>
               <p className="text-muted-foreground font-semibold mb-4">
-                Integrar a FARVIEW en sus proyectos
+                Integrar FARVIEW en sesiones estratégicas de clientes
               </p>
               {expandedOption === 'opcion2' && (
                 <div className="mt-6 pt-6 border-t border-border space-y-4">
                   <div>
                     <h4 className="font-bold text-foreground mb-2">Descripción:</h4>
                     <p className="text-muted-foreground">
-                      Zony Digital integra a FARVIEW y los FWD Action Rooms como un servicio premium dentro de su portafolio de consultoría.
+                      Hogan Lovells integra a FARVIEW y los FWD Action Rooms como un servicio premium dentro de su portafolio para clientes corporativos, potenciando transacciones y decisiones estratégicas.
                     </p>
                   </div>
                   <div>
@@ -615,14 +615,14 @@ export default function Home() {
                 />
               </div>
               <p className="text-muted-foreground font-semibold mb-4">
-                Zony Digital como distribuidor/referrer
+                Hogan Lovells como distribuidor/integrador
               </p>
               {expandedOption === 'opcion3' && (
                 <div className="mt-6 pt-6 border-t border-border space-y-4">
                   <div>
                     <h4 className="font-bold text-foreground mb-2">Descripción:</h4>
                     <p className="text-muted-foreground">
-                      Zony Digital actúa como socio de canal, identificando oportunidades en su red y refiriendo clientes a FARVIEW.
+                      Hogan Lovells actúa como socio de canal, identificando oportunidades en su red de clientes corporativos y refiriendo a FARVIEW para sesiones estratégicas de alto impacto.
                     </p>
                   </div>
                   <div>
@@ -646,7 +646,7 @@ export default function Home() {
       <section className="section bg-white">
         <div className="container text-center">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-8">
-            Conversemos Sobre el Futuro de <span className="text-primary">Zony Digital</span>
+            Conversemos Sobre el Futuro de <span className="text-primary">Hogan Lovells México</span>
           </h2>
           <p className="text-xl text-muted-foreground mb-12 max-w-2xl mx-auto">
             Exploraremos cómo FARVIEW puede potenciar tu organización y generar valor tangible.
@@ -672,7 +672,7 @@ export default function Home() {
               <textarea
                 value={conclusionesData.conclusiones}
                 onChange={(e) => handleConclusionesChange('conclusiones', e.target.value)}
-                placeholder="Escribe aquí las conclusiones principales de la sesión...\n\nEjemplo:\n• FARVIEW es la solución para alinear equipos en Zony Digital\n• Necesitamos FWD Action Rooms para implementar cambios estratégicos\n• La prospectiva es crítica para anticipar cambios de mercado\n• Próxima sesión: Definir fases de implementación"
+                placeholder="Escribe aquí las conclusiones principales de la sesión...\n\nEjemplo:\n• FARVIEW es la solución para alinear equipos en Hogan Lovells\n• Necesitamos FWD Action Rooms para decisiones críticas\n• La anticipación es crítica para prácticas estratégicas\n• Próxima sesión: Definir piloto en una práctica"
                 className="w-full h-64 p-4 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary resize-none font-sans text-muted-foreground"
               />
             </div>
@@ -693,7 +693,7 @@ export default function Home() {
                         onChange={(e) => handleCompromisoChange('revisar', e.target.checked)}
                         className="w-5 h-5 rounded border-border cursor-pointer"
                       />
-                      <span className="text-muted-foreground">Zony Digital: Revisar propuesta de FARVIEW</span>
+                      <span className="text-muted-foreground">Hogan Lovells: Revisar propuesta de FARVIEW</span>
                     </label>
                     <label className="flex items-center gap-3 cursor-pointer">
                       <input

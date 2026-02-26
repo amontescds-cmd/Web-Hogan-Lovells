@@ -6,7 +6,7 @@ export default function Login() {
   const [error, setError] = useState('');
   const [, setLocation] = useLocation();
 
-  const CORRECT_PASSWORD = 'FARVIEW2026@';
+  const CORRECT_PASSWORD = 'HLM2026@';
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
