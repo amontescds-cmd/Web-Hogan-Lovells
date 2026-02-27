@@ -485,7 +485,7 @@ export default function Home() {
               <div className="text-5xl mb-4"></div>
               <h3 className="text-2xl font-bold text-foreground mb-4">Anticipación de Tendencias y Cambios</h3>
               <p className="text-muted-foreground mb-6">
-                Utilizar FWD Futures para que Hogan Lovells anticipe cambios en jurisprudencia, regulaciones, y tendencias del mercado legal. Esto permite posicionar prácticas y servicios antes de que la demanda lo requiera, creando ventaja competitiva en sectores clave como Compliance, Arbitraje y M&A.
+                Utilizar FWD Futures (Previsión) para que Hogan Lovells anticipe cambios en jurisprudencia, regulaciones, y tendencias del mercado legal. Esto permite posicionar prácticas y servicios antes de que la demanda lo requiera, creando ventaja competitiva en sectores clave como Compliance, Arbitraje y M&A.
               </p>
               <div className="flex items-center gap-2 text-sm text-primary font-semibold">
                 <span>✓</span>
@@ -496,7 +496,7 @@ export default function Home() {
               <div className="text-5xl mb-4"></div>
               <h3 className="text-2xl font-bold text-foreground mb-4">Redefinición Estratégica de la Propuesta de Valor</h3>
               <p className="text-muted-foreground mb-6">
-                Mediante FWD Strategy, Hogan Lovells co-crea con su equipo de socios y líderes de práctica una estrategia clara que integre prospectiva, posicionamiento diferenciado y ejecución coordinada. Esto asegura que la estrategia sea una brújula viva que guía decisiones diarias, no solo un documento.
+                Mediante FWD Strategy (Planeación estratégica), Hogan Lovells co-crea con su equipo de socios y líderes de práctica una estrategia clara que integre prospectiva, posicionamiento diferenciado y ejecución coordinada. Esto asegura que la estrategia sea una brújula viva que guía decisiones diarias, no solo un documento.
               </p>
               <div className="flex items-center gap-2 text-sm text-primary font-semibold">
                 <span>✓</span>
@@ -507,7 +507,7 @@ export default function Home() {
               <div className="text-5xl mb-4"></div>
               <h3 className="text-2xl font-bold text-foreground mb-4">Alineamiento de Equipos en Temas Clave de la Firma</h3>
               <p className="text-muted-foreground mb-6">
-                Cuando Hogan Lovells necesita alinear equipos en decisiones críticas (transacciones M&A, arbitrajes internacionales, respuestas de compliance), los FWD Action Rooms crean el espacio para que todos comprendan el "por qué", resuelvan conflictos de criterio y se comprometan con la ejecución coordinada. Acelera decisiones y reduce fricción.
+                Cuando Hogan Lovells necesita alinear equipos (Reuniones clave) en decisiones críticas (transacciones M&A, arbitrajes internacionales, respuestas de compliance), los FWD Action Rooms crean el espacio para que todos comprendan el "por qué", resuelvan conflictos de criterio y se comprometan con la ejecución coordinada. Acelera decisiones y reduce fricción.
               </p>
               <div className="flex items-center gap-2 text-sm text-primary font-semibold">
                 <span>✓</span>
