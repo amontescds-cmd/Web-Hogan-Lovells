@@ -179,7 +179,7 @@ export default function Home() {
                 Prospectiva - Estrategia - Alineamiento Grupal - Ejecución
               </h1>
               <p className="text-xl text-muted-foreground mb-8 leading-relaxed">
-                Cómo FARVIEW puede potenciar los proyectos en Zony Digital. Con Prospectiva, Estrategia y Alineamiento para líderes que quieren adelantarse al cambio y construir organizaciones con propósito.
+                Cómo FARVIEW puede potenciar los proyectos en Hogan Lovells. Con Prospectiva, Estrategia y Alineamiento para líderes que quieren adelantarse al cambio y construir organizaciones con propósito.
               </p>
 
             </div>
