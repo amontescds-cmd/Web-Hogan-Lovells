@@ -546,7 +546,7 @@ export default function Home() {
                   <div>
                     <h4 className="font-bold text-foreground mb-2">Descripción:</h4>
                     <p className="text-muted-foreground">
-                      El primer paso es que Hogan Lovells prueba la metodología de FARVIEW en una práctica específica (Reunión Clave entre socios). Ej: Alineamiento ante retos actuales de la firma MX, restos de cambio internos/externos, análisis de portafolio de productos, etc.  Esto sirve como un caso de éxito rotundo y una prueba de valor irrefutable para escalabilidad.
+                      El primer paso es que Hogan Lovells prueba la metodología de FARVIEW en una práctica específica (Reunión Clave entre socios). Ej: Alineamiento ante retos actuales de la firma MX, retos de cambio internos/externos, análisis de portafolio de productos, planeación estratégica, previsión, etc.  Esto sirve como un caso de éxito rotundo y una prueba de valor irrefutable para escalabilidad.
                     </p>
                   </div>
                   <div>
