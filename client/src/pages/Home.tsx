@@ -567,39 +567,39 @@ export default function Home() {
       </section>
 
       {/* Para Asociaciones Section */}
-      <section className="section bg-gradient-to-r from-secondary/30 to-secondary/50 border-t-4 border-primary">
+      <section className="section bg-gradient-to-r from-secondary/30 to-secondary/50 border-t-4 border-primary py-8">
         <div className="container">
           <div className="max-w-3xl mx-auto">
-            <div className="bg-white rounded-xl p-8 shadow-lg border-l-4 border-primary">
-              <div className="flex items-start gap-4 mb-6">
-                <div className="text-4xl">🤝</div>
+            <div className="bg-white rounded-xl p-6 shadow-lg border-l-4 border-primary">
+              <div className="flex items-start gap-3 mb-3">
+                <div className="text-3xl flex-shrink-0">🤝</div>
                 <div className="flex-1">
-                  <h3 className="text-3xl font-bold text-foreground mb-2">Para Asociaciones Civiles</h3>
-                  <p className="text-lg text-primary font-semibold">Alineamiento estratégico para organizaciones con múltiples actores</p>
+                  <h3 className="text-2xl font-bold text-foreground mb-1">Para Asociaciones Civiles</h3>
+                  <p className="text-base text-primary font-semibold">Alineamiento estratégico para organizaciones con múltiples actores</p>
                 </div>
               </div>
               
-              <p className="text-muted-foreground mb-6 leading-relaxed">
+              <p className="text-muted-foreground mb-4 leading-relaxed text-justify" style={{textAlign: 'justify'}}>
                 Las asociaciones civiles enfrentan retos únicos: coordinar múltiples perspectivas, tomar decisiones complejas sobre reformas y políticas, y ejecutar con impacto. FARVIEW FWD Action Rooms crea el espacio para que líderes de diferentes áreas alineen visión, resuelvan conflictos de criterio y se comprometan con la ejecución coordinada.
               </p>
 
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
-                <div className="bg-secondary/20 rounded-lg p-4">
-                  <p className="font-bold text-foreground mb-2">✓ Decisiones Coordinadas</p>
-                  <p className="text-sm text-muted-foreground">Múltiples actores, una dirección clara</p>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3 mb-4">
+                <div className="bg-secondary/20 rounded-lg p-3">
+                  <p className="font-bold text-foreground mb-1 text-sm">✓ Decisiones Coordinadas</p>
+                  <p className="text-xs text-muted-foreground text-justify">Múltiples actores, una dirección clara</p>
                 </div>
-                <div className="bg-secondary/20 rounded-lg p-4">
-                  <p className="font-bold text-foreground mb-2">✓ Impacto Amplificado</p>
-                  <p className="text-sm text-muted-foreground">Estrategia compartida, ejecución ágil</p>
+                <div className="bg-secondary/20 rounded-lg p-3">
+                  <p className="font-bold text-foreground mb-1 text-sm">✓ Impacto Amplificado</p>
+                  <p className="text-xs text-muted-foreground text-justify">Estrategia compartida, ejecución ágil</p>
                 </div>
-                <div className="bg-secondary/20 rounded-lg p-4">
-                  <p className="font-bold text-foreground mb-2">✓ Confianza Interna</p>
-                  <p className="text-sm text-muted-foreground">Transparencia en el "por qué" de cada decisión</p>
+                <div className="bg-secondary/20 rounded-lg p-3">
+                  <p className="font-bold text-foreground mb-1 text-sm">✓ Confianza Interna</p>
+                  <p className="text-xs text-muted-foreground text-justify">Transparencia en el "por qué" de cada decisión</p>
                 </div>
               </div>
 
-              <div className="bg-primary/5 border border-primary/20 rounded-lg p-4 mb-6">
-                <p className="text-sm text-foreground font-semibold">💡 Oferta Especial: Costo especial para asociaciones civiles y organizaciones sin fines de lucro</p>
+              <div className="bg-primary/5 border border-primary/20 rounded-lg p-3 mb-4">
+                <p className="text-xs text-foreground font-semibold text-justify">💡 Oferta Especial: Costo especial para asociaciones civiles y organizaciones sin fines de lucro</p>
               </div>
 
               <button 
@@ -607,7 +607,7 @@ export default function Home() {
                   const message = `Hola, me interesa agendar una Reunión Clave para nuestra asociación. ¿Cuál es el costo especial para organizaciones sin fines de lucro?`;
                   alert(message);
                 }}
-                className="w-full bg-primary hover:bg-primary/90 text-white font-bold py-3 px-6 rounded-lg transition-colors duration-200"
+                className="w-full bg-primary hover:bg-primary/90 text-white font-bold py-2 px-6 rounded-lg transition-colors duration-200 text-sm"
               >
                 Agendar una Reunión Clave
               </button>
