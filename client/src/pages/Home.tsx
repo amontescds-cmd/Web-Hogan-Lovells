@@ -563,6 +563,55 @@ export default function Home() {
               )}
             </div>
 
+            {/* Para Asociaciones Civiles - Recuadro especial compacto */}
+            <div className="md:col-span-3 -mx-4 md:-mx-8 bg-gradient-to-r from-blue-50 to-indigo-50 rounded-xl px-6 md:px-8 py-4 border border-blue-200 shadow-sm">
+              <div className="flex flex-col md:flex-row gap-4 items-start">
+                {/* Icono y Título */}
+                <div className="flex-shrink-0">
+                  <div className="text-3xl">🤝</div>
+                </div>
+                
+                {/* Contenido principal */}
+                <div className="flex-1">
+                  <h3 className="text-xl font-bold text-foreground mb-0.5">Para Asociaciones Civiles</h3>
+                  <p className="text-xs text-primary font-semibold mb-2">Alineamiento estratégico para organizaciones con múltiples actores</p>
+                  
+                  <p className="text-xs text-muted-foreground text-justify mb-3">
+                    Las asociaciones civiles enfrentan retos únicos: coordinar múltiples perspectivas, tomar decisiones complejas sobre reformas y políticas, y ejecutar con impacto. FARVIEW FWD Action Rooms crea el espacio para que líderes de diferentes áreas alineen visión, resuelvan conflictos de criterio y se comprometan con la ejecución coordinada.
+                  </p>
+                  
+                  {/* Beneficios en 3 columnas compactas */}
+                  <div className="grid grid-cols-3 gap-2 mb-2">
+                    <div className="text-xs">
+                      <p className="font-bold text-foreground mb-1">✓ Decisiones Coordinadas</p>
+                      <p className="text-muted-foreground">Múltiples actores, una dirección clara</p>
+                    </div>
+                    <div className="text-xs">
+                      <p className="font-bold text-foreground mb-1">✓ Impacto Amplificado</p>
+                      <p className="text-muted-foreground">Estrategia compartida, ejecución ágil</p>
+                    </div>
+                    <div className="text-xs">
+                      <p className="font-bold text-foreground mb-1">✓ Confianza Interna</p>
+                      <p className="text-muted-foreground">Transparencia en el "por qué" de cada decisión</p>
+                    </div>
+                  </div>
+                  
+                  {/* Oferta especial */}
+                  <p className="text-xs text-primary font-semibold mb-2">💡 Oferta Especial: Costo especial para asociaciones civiles y organizaciones sin fines de lucro</p>
+                </div>
+                
+                {/* Botón */}
+                <div className="flex-shrink-0">
+                  <button
+                    onClick={() => alert('¡Gracias por tu interés! Nos pondremos en contacto pronto.')}
+                    className="bg-primary hover:bg-primary/90 text-white font-bold py-2 px-4 rounded-lg whitespace-nowrap text-sm transition-colors"
+                  >
+                    Agendar una Reunión Clave
+                  </button>
+                </div>
+              </div>
+            </div>
+
             {/* Opción 2 */}
             <div
               className={`expandable-card ${expandedOption === 'opcion2' ? 'expanded' : ''} rounded-xl`}
