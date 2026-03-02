@@ -597,7 +597,7 @@ export default function Home() {
                   </div>
                   
                   {/* Oferta especial */}
-                  <p className="text-xs text-primary font-semibold mb-2">💡 Oferta Especial: Costo especial para asociaciones civiles y organizaciones sin fines de lucro</p>
+                  <p className="text-xs text-primary font-semibold mb-2">Oferta Especial: Costo especial para asociaciones civiles y organizaciones sin fines de lucro</p>
                 </div>
                 
                 {/* Botón */}
