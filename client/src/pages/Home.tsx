@@ -564,7 +564,7 @@ export default function Home() {
             </div>
 
             {/* Para Asociaciones Civiles - Recuadro especial compacto */}
-            <div className="md:col-span-3 -mx-4 md:-mx-8 bg-gradient-to-r from-blue-50 to-indigo-50 rounded-xl px-6 md:px-8 py-4 border border-blue-200 shadow-sm">
+            <div className="md:col-span-3 -mx-4 md:-mx-8 rounded-xl px-6 md:px-8 py-4 shadow-sm">
               <div className="flex flex-col md:flex-row gap-4 items-start">
                 {/* Icono y Título */}
                 <div className="flex-shrink-0">
