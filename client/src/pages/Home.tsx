@@ -577,7 +577,7 @@ export default function Home() {
                   <p className="text-xs text-primary font-semibold mb-2">Las organizaciones del tercer nivel, necesitan tener claridad de sus retos para lograr sus propósitos</p>
                   
                   <p className="text-xs text-muted-foreground text-justify mb-3">
-                    Las asociaciones civiles enfrentan retos únicos: coordinar múltiples perspectivas, tomar decisiones complejas sobre reformas y políticas, y ejecutar con impacto. FARVIEW FWD Action Rooms crea el espacio para que líderes de diferentes áreas alineen visión, resuelvan conflictos de criterio y se comprometan con la ejecución coordinada.
+                    Una parte de la inversión de nuestro tiempo se destina a facilitar FWD Action Rooms para organizaciones sin fines de lucro, ayudándolas a fortalecer su estrategia, su gobernanza y su impacto.
                   </p>
                   
                   {/* Beneficios en 3 columnas compactas */}
@@ -605,6 +605,28 @@ export default function Home() {
                     <p className="text-xs text-foreground text-justify">
                       Contamos con una <span className="font-semibold">agenda estándar en Planeación Estratégica</span>. Si el tema a tratar en la reunión es otro, nos alineamos con el líder de la sesión para diseñar la agenda.
                     </p>
+                  </div>
+                  
+                  {/* Tipos de Reuniones */}
+                  <div className="mb-3">
+                    <p className="text-xs font-bold text-foreground mb-2">📋 Tipos de Reuniones Disponibles:</p>
+                    <ul className="text-xs space-y-2">
+                      <li className="text-foreground text-justify">
+                        <span className="font-semibold">Alineamiento Estratégico:</span> Reunión para definir con el grupo una estrategia - plan de acción en cualquier tema.
+                      </li>
+                      <li className="text-foreground text-justify">
+                        <span className="font-semibold">Planeación Estratégica:</span> Reunión para definir la estrategia de la organización y revisión de fundamentales.
+                      </li>
+                      <li className="text-foreground text-justify">
+                        <span className="font-semibold">Mejora Operativa:</span> Reunión para analizar y establecer proyectos internos de mejora operativa.
+                      </li>
+                      <li className="text-foreground text-justify">
+                        <span className="font-semibold">Misión y su Cumplimiento:</span> Reunión para analizar y definir estrategias para cumplir la misión con mayor eficiencia.
+                      </li>
+                      <li className="text-foreground text-justify">
+                        <span className="font-semibold">Otros Temas:</span> Manejamos reuniones a la medida con una definición previa de la agenda.
+                      </li>
+                    </ul>
                   </div>
                   
                   {/* Oferta especial */}
