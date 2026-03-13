@@ -574,7 +574,7 @@ export default function Home() {
                 {/* Contenido principal */}
                 <div className="flex-1">
                   <img src="/ongs-oscs-logo.png" alt="ONGs - OSCs" className="h-12 mb-2" />
-                  <p className="text-xs text-primary font-semibold mb-2">Las ONGs - OSCs, necesitan tener claridad de sus retos para lograr sus propósitos.</p>
+                  <p className="text-xs text-primary font-semibold mb-2">Probono/Tarifa especial</p>
                   
                   <p className="text-xs text-muted-foreground text-justify mb-3">
                     Una parte de la inversión de nuestro tiempo se destina a facilitar FWD Action Rooms para organizaciones sin fines de lucro, ayudándolas a fortalecer su estrategia, su gobernanza y su impacto. Tienen una duración de 3 hrs, y los honorarios solamente equivalen al 30% de los honorarios estándar.
@@ -610,7 +610,7 @@ export default function Home() {
                   
                   {/* Recuadro destacado - Pro Bono y Tarifa Especial */}
                   <div className="bg-yellow-50 border-l-4 border-yellow-400 p-3 mb-3 rounded">
-                    <p className="text-xs font-bold text-foreground mb-2">💼 Opciones de Apoyo</p>
+                    <p className="text-xs font-bold text-foreground mb-2">💼 Lo llevamos a cabo en la Ciudad de México, en caso de organizaciones que se encuentren en otros lugares, incluyendo países, tenemos la opción de llevar a cabo la reunión de forma virtual.</p>
                     <p className="text-xs text-foreground text-justify mb-2">
                       Apoyamos a organizaciones sin fines de lucro o de la sociedad civil mediante <span className="font-semibold">Pro Bono o Tarifa Especial</span>, dependiendo de la disponibilidad del tiempo.
                     </p>
