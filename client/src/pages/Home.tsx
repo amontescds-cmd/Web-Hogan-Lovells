@@ -573,7 +573,7 @@ export default function Home() {
                 
                 {/* Contenido principal */}
                 <div className="flex-1">
-                  <h3 className="text-xl font-bold text-foreground mb-0.5" style={{color: '#d4af37'}}>FARVIEW ONGs - OSCs</h3>
+                  <img src="/ongs-oscs-logo.png" alt="ONGs - OSCs" className="h-12 mb-2" />
                   <p className="text-xs text-primary font-semibold mb-2">Alineamiento estratégico para organizaciones con múltiples actores</p>
                   
                   <p className="text-xs text-muted-foreground text-justify mb-3">
