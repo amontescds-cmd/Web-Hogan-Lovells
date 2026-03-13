@@ -574,7 +574,7 @@ export default function Home() {
                 {/* Contenido principal */}
                 <div className="flex-1">
                   <img src="/ongs-oscs-logo.png" alt="ONGs - OSCs" className="h-12 mb-2" />
-                  <p className="text-xs text-primary font-semibold mb-2">Alineamiento estratégico para organizaciones con múltiples actores</p>
+                  <p className="text-xs text-primary font-semibold mb-2">Las organizaciones del tercer nivel, necesitan tener claridad de sus retos para lograr sus propósitos</p>
                   
                   <p className="text-xs text-muted-foreground text-justify mb-3">
                     Las asociaciones civiles enfrentan retos únicos: coordinar múltiples perspectivas, tomar decisiones complejas sobre reformas y políticas, y ejecutar con impacto. FARVIEW FWD Action Rooms crea el espacio para que líderes de diferentes áreas alineen visión, resuelvan conflictos de criterio y se comprometan con la ejecución coordinada.
@@ -608,7 +608,7 @@ export default function Home() {
                   </div>
                   
                   {/* Oferta especial */}
-                  <p className="text-xs text-primary font-semibold mb-2">Oferta Especial: Costo especial para asociaciones civiles y organizaciones sin fines de lucro</p>
+                  <p className="text-xs text-primary font-semibold mb-2">Para mayor información contáctanos</p>
                 </div>
               </div>
             </div>
