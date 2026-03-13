@@ -568,12 +568,12 @@ export default function Home() {
               <div className="flex flex-col md:flex-row gap-4 items-start">
                 {/* Icono y Título */}
                 <div className="flex-shrink-0">
-                  <div className="text-3xl">🤝</div>
+                  <div className="text-3xl"></div>
                 </div>
                 
                 {/* Contenido principal */}
                 <div className="flex-1">
-                  <h3 className="text-xl font-bold text-foreground mb-0.5">Para Asociaciones Civiles</h3>
+                  <h3 className="text-xl font-bold text-foreground mb-0.5" style={{color: '#d4af37'}}>FARVIEW ONGs - OSCs</h3>
                   <p className="text-xs text-primary font-semibold mb-2">Alineamiento estratégico para organizaciones con múltiples actores</p>
                   
                   <p className="text-xs text-muted-foreground text-justify mb-3">
