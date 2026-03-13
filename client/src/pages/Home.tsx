@@ -580,19 +580,31 @@ export default function Home() {
                     Una parte de la inversión de nuestro tiempo se destina a facilitar FWD Action Rooms para organizaciones sin fines de lucro, ayudándolas a fortalecer su estrategia, su gobernanza y su impacto.
                   </p>
                   
-                  {/* Beneficios en 3 columnas compactas */}
+                  {/* Tipos de Reuniones en 3 columnas */}
                   <div className="grid grid-cols-3 gap-2 mb-2">
                     <div className="text-xs">
-                      <p className="font-bold text-foreground mb-1">✓ Decisiones Coordinadas</p>
-                      <p className="text-muted-foreground">Múltiples actores, una dirección clara</p>
+                      <p className="font-bold text-foreground mb-1">✓ Alineamiento Estratégico</p>
+                      <p className="text-muted-foreground">Definir estrategia y plan de acción en cualquier tema</p>
                     </div>
                     <div className="text-xs">
-                      <p className="font-bold text-foreground mb-1">✓ Impacto Amplificado</p>
-                      <p className="text-muted-foreground">Estrategia compartida, ejecución ágil</p>
+                      <p className="font-bold text-foreground mb-1">✓ Planeación Estratégica</p>
+                      <p className="text-muted-foreground">Definir estrategia de la organización y fundamentales</p>
                     </div>
                     <div className="text-xs">
-                      <p className="font-bold text-foreground mb-1">✓ Confianza Interna</p>
-                      <p className="text-muted-foreground">Transparencia en el "por qué" de cada decisión</p>
+                      <p className="font-bold text-foreground mb-1">✓ Mejora Operativa</p>
+                      <p className="text-muted-foreground">Analizar y establecer proyectos de mejora interna</p>
+                    </div>
+                  </div>
+                  
+                  {/* Segunda fila de tipos de reuniones */}
+                  <div className="grid grid-cols-2 gap-2 mb-2">
+                    <div className="text-xs">
+                      <p className="font-bold text-foreground mb-1">✓ Misión y su Cumplimiento</p>
+                      <p className="text-muted-foreground">Definir estrategias para cumplir la misión con eficiencia</p>
+                    </div>
+                    <div className="text-xs">
+                      <p className="font-bold text-foreground mb-1">✓ Otros Temas</p>
+                      <p className="text-muted-foreground">Reuniones a la medida con definición previa de agenda</p>
                     </div>
                   </div>
                   
@@ -606,28 +618,7 @@ export default function Home() {
                       Contamos con una <span className="font-semibold">agenda estándar en Planeación Estratégica</span>. Si el tema a tratar en la reunión es otro, nos alineamos con el líder de la sesión para diseñar la agenda.
                     </p>
                   </div>
-                  
-                  {/* Tipos de Reuniones */}
-                  <div className="mb-3">
-                    <p className="text-xs font-bold text-foreground mb-2">📋 Tipos de Reuniones Disponibles:</p>
-                    <ul className="text-xs space-y-2">
-                      <li className="text-foreground text-justify">
-                        <span className="font-semibold">Alineamiento Estratégico:</span> Reunión para definir con el grupo una estrategia - plan de acción en cualquier tema.
-                      </li>
-                      <li className="text-foreground text-justify">
-                        <span className="font-semibold">Planeación Estratégica:</span> Reunión para definir la estrategia de la organización y revisión de fundamentales.
-                      </li>
-                      <li className="text-foreground text-justify">
-                        <span className="font-semibold">Mejora Operativa:</span> Reunión para analizar y establecer proyectos internos de mejora operativa.
-                      </li>
-                      <li className="text-foreground text-justify">
-                        <span className="font-semibold">Misión y su Cumplimiento:</span> Reunión para analizar y definir estrategias para cumplir la misión con mayor eficiencia.
-                      </li>
-                      <li className="text-foreground text-justify">
-                        <span className="font-semibold">Otros Temas:</span> Manejamos reuniones a la medida con una definición previa de la agenda.
-                      </li>
-                    </ul>
-                  </div>
+
                   
                   {/* Oferta especial */}
                   <p className="text-xs text-primary font-semibold mb-2">Para mayor información contáctanos</p>
