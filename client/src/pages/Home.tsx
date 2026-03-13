@@ -574,10 +574,10 @@ export default function Home() {
                 {/* Contenido principal */}
                 <div className="flex-1">
                   <img src="/ongs-oscs-logo.png" alt="ONGs - OSCs" className="h-12 mb-2" />
-                  <p className="text-xs text-primary font-semibold mb-2">Las organizaciones del tercer nivel, necesitan tener claridad de sus retos para lograr sus propósitos</p>
+                  <p className="text-xs text-primary font-semibold mb-2">Las ONGs - OSCs, necesitan tener claridad de sus retos para lograr sus propósitos.</p>
                   
                   <p className="text-xs text-muted-foreground text-justify mb-3">
-                    Una parte de la inversión de nuestro tiempo se destina a facilitar FWD Action Rooms para organizaciones sin fines de lucro, ayudándolas a fortalecer su estrategia, su gobernanza y su impacto.
+                    Una parte de la inversión de nuestro tiempo se destina a facilitar FWD Action Rooms para organizaciones sin fines de lucro, ayudándolas a fortalecer su estrategia, su gobernanza y su impacto. Tienen una duración de 3 hrs, y los honorarios solamente equivalen al 30% de los honorarios estándar.
                   </p>
                   
                   {/* Tipos de Reuniones en 3 columnas */}
