@@ -599,16 +599,6 @@ export default function Home() {
                   {/* Oferta especial */}
                   <p className="text-xs text-primary font-semibold mb-2">Oferta Especial: Costo especial para asociaciones civiles y organizaciones sin fines de lucro</p>
                 </div>
-                
-                {/* Botón */}
-                <div className="flex-shrink-0">
-                  <button
-                    onClick={() => alert('¡Gracias por tu interés! Nos pondremos en contacto pronto.')}
-                    className="bg-primary hover:bg-primary/90 text-white font-bold py-2 px-4 rounded-lg whitespace-nowrap text-sm transition-colors"
-                  >
-                    Agendar una Reunión Clave
-                  </button>
-                </div>
               </div>
             </div>
 
