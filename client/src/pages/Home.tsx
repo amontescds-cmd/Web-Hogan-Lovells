@@ -610,7 +610,7 @@ export default function Home() {
                   
                   {/* Recuadro destacado - Pro Bono y Tarifa Especial */}
                   <div className="bg-yellow-50 border-l-4 border-yellow-400 p-3 mb-3 rounded">
-                    <p className="text-xs font-bold text-foreground mb-2">💼 Lo llevamos a cabo en la Ciudad de México, en caso de organizaciones que se encuentren en otros lugares, incluyendo países, tenemos la opción de llevar a cabo la reunión de forma virtual.</p>
+                    <p className="text-xs font-bold text-foreground mb-2">Lo llevamos a cabo en la Ciudad de México, en caso de organizaciones que se encuentren en otros lugares, incluyendo países, tenemos la opción de llevar a cabo la reunión de forma virtual.</p>
                     <p className="text-xs text-foreground text-justify mb-2">
                       Apoyamos a organizaciones sin fines de lucro o de la sociedad civil mediante <span className="font-semibold">Pro Bono o Tarifa Especial</span>, dependiendo de la disponibilidad del tiempo.
                     </p>
